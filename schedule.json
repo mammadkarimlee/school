@@ -1,0 +1,951 @@
+{
+  "classes": {
+    "Preschool- Nigina": {
+      "Monday": {
+        "1": {"lesson":"CircleT","teacher":"NurcanK / Nigina"},
+        "3": {"lesson":"Science","teacher":"Nigina"},
+        "5": {"lesson":"Phonics","teacher":"Nigina"},
+        "7": {"lesson":"MathSL","teacher":"NurcanK / Nigina"},
+        "9": {"lesson":"PE1","teacher":"Sport CSlaüslesymanƏ"},
+        "11": {"lesson":"Math","teacher":"Nigina"},
+        "13": {"lesson":"PlayTime","teacher":"Nigina / NurcanK"}
+      },
+      "Tuesday": {
+        "1": {"lesson":"CircleT","teacher":"NurcanK / Nigina"},
+        "3": {"lesson":"Phonics","teacher":"Nigina"},
+        "5": {"lesson":"Math","teacher":"Nigina"},
+        "7": {"lesson":"Arts","teacher":"NəzrinH / NurcanK"},
+        "9": {"lesson":"PlayTime","teacher":"Nigina / NurcanK"},
+        "11": {"lesson":"PE1","teacher":"Sport CSlaüslesymanƏ"}
+      },
+      "Wednesday": {
+        "1": {"lesson":"CircleT","teacher":"NurcanK / Nigina"},
+        "3": {"lesson":"Phonics","teacher":"Nigina"},
+        "5": {"lesson":"Phonics","teacher":"Nigina"},
+        "7": {"lesson":"Turkish","teacher":"FidanN"},
+        "9": {"lesson":"Azerb","teacher":"SolmazM"},
+        "11": {"lesson":"Math","teacher":"Nigina"},
+        "13": {"lesson":"EngSL","teacher":"NurcanK / Nigina"},
+        "15": {"lesson":"PlayTime","teacher":"Nigina / NurcanK"}
+      },
+      "Thursday": {
+        "1": {"lesson":"CircleT","teacher":"NurcanK / Nigina"},
+        "3": {"lesson":"Music","teacher":"KamranƏ"},
+        "5": {"lesson":"Robotics","teacher":"Arzu Q"},
+        "7": {"lesson":"EngSL","teacher":"NurcanK / Nigina"},
+        "9": {"lesson":"EngSL","teacher":"NurcanK / Nigina"},
+        "11": {"lesson":"Math","teacher":"Nigina"},
+        "13": {"lesson":"PlayTime","teacher":"NurcanK / Nigina"}
+      },
+      "Friday": {
+        "1": {"lesson":"CircleT","teacher":"NurcanK / Nigina"},
+        "3": {"lesson":"Phonics","teacher":"Nigina"},
+        "5": {"lesson":"MathSL","teacher":"NurcanK / Nigina"},
+        "7": {"lesson":"MathSL","teacher":"NurcanK / Nigina"},
+        "9": {"lesson":"Azerb","teacher":"SolmazM"},
+        "11": {"lesson":"Science","teacher":"Nigina"},
+        "13": {"lesson":"EngSL","teacher":"NurcanK / Nigina"},
+        "15": {"lesson":"PlayTime","teacher":"NurcanK / Nigina"}
+      }
+    },
+    "Preschool-Aysu": {
+      "Monday": {
+        "1": {"lesson":"CircleT","teacher":"Aysu / AyselP"},
+        "3": {"lesson":"Azerb","teacher":"SolmazM"},
+        "5": {"lesson":"Arts","teacher":"NəzrinH / AyselP"},
+        "7": {"lesson":"Math","teacher":"Aysu"},
+        "9": {"lesson":"Phonics","teacher":"Aysu"},
+        "11": {"lesson":"PlayTime","teacher":"Aysu / AyselP"}
+      },
+      "Tuesday": {
+        "1": {"lesson":"CircleT","teacher":"Aysu / AyselP"},
+        "3": {"lesson":"Azerb","teacher":"SolmazM"},
+        "5": {"lesson":"Science","teacher":"Aysu"},
+        "7": {"lesson":"PE1","teacher":"Sport CSlaüslesymanƏ"},
+        "9": {"lesson":"Phonics","teacher":"Aysu"},
+        "11": {"lesson":"PlayTime","teacher":"Aysu / AyselP"}
+      },
+      "Wednesday": {
+        "1": {"lesson":"CircleT","teacher":"Aysu / AyselP"},
+        "3": {"lesson":"Phonics","teacher":"Aysu"},
+        "5": {"lesson":"MathSL","teacher":"AyselP / Aysu"},
+        "7": {"lesson":"EngSL","teacher":"Aysu / AyselP"},
+        "9": {"lesson":"Turkish","teacher":"FidanN"},
+        "11": {"lesson":"MathSL","teacher":"AyselP / Aysu"},
+        "13": {"lesson":"PlayTime","teacher":"Aysu / AyselP"}
+      },
+      "Thursday": {
+        "1": {"lesson":"CircleT","teacher":"Aysu / AyselP"},
+        "3": {"lesson":"Phonics","teacher":"Aysu"},
+        "5": {"lesson":"MathSL","teacher":"AyselP / Aysu"},
+        "7": {"lesson":"PE1","teacher":"Sport CSlaüslesymanƏ"},
+        "9": {"lesson":"Robotics","teacher":"Arzu Q"},
+        "11": {"lesson":"PlayTime","teacher":"Aysu / AyselP"}
+      },
+      "Friday": {
+        "1": {"lesson":"CircleT","teacher":"Aysu / AyselP"},
+        "3": {"lesson":"Music","teacher":"KamranƏ"},
+        "5": {"lesson":"Math","teacher":"Aysu"},
+        "7": {"lesson":"EngSL","teacher":"Aysu / AyselP"},
+        "9": {"lesson":"EngSL","teacher":"Aysu / AyselP"},
+        "11": {"lesson":"Math","teacher":"Aysu"},
+        "13": {"lesson":"PlayTime","teacher":"Aysu / AyselP"}
+      }
+    },
+
+    "Preschool-Aydan": {
+      "Monday": {
+        "1": {"lesson":"CircleT","teacher":"AytənƏ / AydanBA"},
+        "3": {"lesson":"Phonics","teacher":"AydanBA"},
+        "5": {"lesson":"MathSL","teacher":"AytənƏ / AydanBA"},
+        "7": {"lesson":"Turkish","teacher":"FidanN"},
+        "9": {"lesson":"MathSL","teacher":"AytənƏ / AydanBA"},
+        "11": {"lesson":"Arts","teacher":"NəzrinH / AytənƏ"},
+        "13": {"lesson":"PlayTime","teacher":"AydanBA / AytənƏ"}
+      },
+      "Tuesday": {
+        "1": {"lesson":"CircleT","teacher":"AytənƏ / AydanBA"},
+        "3": {"lesson":"Phonics","teacher":"AydanBA"},
+        "5": {"lesson":"Math","teacher":"AydanBA"},
+        "7": {"lesson":"EngSL","teacher":"AydanBA / AytənƏ"},
+        "9": {"lesson":"Azerb","teacher":"SolmazM"},
+        "11": {"lesson":"Math","teacher":"AydanBA"},
+        "13": {"lesson":"PlayTime","teacher":"AydanBA / AytənƏ"}
+      },
+      "Wednesday": {
+        "1": {"lesson":"CircleT","teacher":"AytənƏ / AydanBA"},
+        "3": {"lesson":"Phonics","teacher":"AydanBA"},
+        "5": {"lesson":"Phonics","teacher":"AydanBA"},
+        "7": {"lesson":"MathSL","teacher":"AytənƏ / AydanBA"},
+        "9": {"lesson":"PlayTime","teacher":"AydanBA / AytənƏ"},
+        "11": {"lesson":"Math","teacher":"AydanBA"},
+        "13": {"lesson":"PE1","teacher":"SüleymanƏ"}
+      },
+      "Thursday": {
+        "1": {"lesson":"CircleT","teacher":"AytənƏ / AydanBA"},
+        "3": {"lesson":"Azerb","teacher":"SolmazM"},
+        "5": {"lesson":"Math","teacher":"AydanBA"},
+        "7": {"lesson":"Music","teacher":"KamranƏ"},
+        "9": {"lesson":"EngSL","teacher":"AydanBA / AytənƏ"},
+        "11": {"lesson":"PlayTime","teacher":"AydanBA / AytənƏ"},
+        "13": {"lesson":"PE1","teacher":"SüleymanƏ"}
+      },
+      "Friday": {
+        "1": {"lesson":"CircleT","teacher":"AytənƏ / AydanBA"},
+        "3": {"lesson":"EngSL","teacher":"AydanBA / AytənƏ"},
+        "5": {"lesson":"Science","teacher":"AydanBA"},
+        "7": {"lesson":"Phonics","teacher":"AydanBA"},
+        "9": {"lesson":"Robotics","teacher":"Arzu Q"},
+        "11": {"lesson":"PlayTime","teacher":"AydanBA / AytənƏ"}
+      }
+    },
+    "Grade 1A": {
+      "Monday": {
+        "1": {"lesson":"Math","teacher":"FatimeM"},
+        "3": {"lesson":"Music","teacher":"KamranƏ"},
+        "5": {"lesson":"Eng G","teacher":"FatimeM"},
+        "7": {"lesson":"Turkish","teacher":"FidanN"},
+        "9": {"lesson":"RaW","teacher":"FatimeM"},
+        "11": {"lesson":"MathSL","teacher":"FatimeM / SəmaD"}
+      },
+      "Tuesday": {
+        "1": {"lesson":"Math","teacher":"FatimeM"},
+        "3": {"lesson":"EngSL","teacher":"Nigare S / FatimeM"},
+        "5": {"lesson":"Club1","teacher":"NəzrinH / SüleymanƏ / SaraZ / NuranəC / KamranƏ / Arzu Q"},
+        "7": {"lesson":"RaW","teacher":"FatimeM"},
+        "9": {"lesson":"Robotics","teacher":"Robotic roomArzu Q"},
+        "11": {"lesson":"Eng G","teacher":"FatimeM"},
+        "13": {"lesson":"SCulture","teacher":"FatimeM"}
+      },
+      "Wednesday": {
+        "1": {"lesson":"EngSL","teacher":"Nigare S / FatimeM"},
+        "3": {"lesson":"Turkish","teacher":"FidanN"},
+        "5": {"lesson":"MathSL","teacher":"FatimeM / SəmaD"},
+        "7": {"lesson":"Computing","teacher":"Comp. Lab SaraZ"},
+        "9": {"lesson":"Eng G","teacher":"FatimeM"},
+        "11": {"lesson":"Math","teacher":"FatimeM"}
+      },
+      "Thursday": {
+        "1": {"lesson":"Eng G","teacher":"FatimeM"},
+        "3": {"lesson":"Azerb","teacher":"SolmazM"},
+        "5": {"lesson":"Science","teacher":"FatimeM"},
+        "7": {"lesson":"Arts","teacher":""},
+        "9": {"lesson":"NəzrinH","teacher":""},
+        "11": {"lesson":"Speaking","teacher":"FatimeM"}
+      },
+      "Friday": {
+        "1": {"lesson":"Azerb","teacher":"SolmazM"},
+        "3": {"lesson":"GPersp","teacher":"Emilya S"},
+        "5": {"lesson":"Math","teacher":"FatimeM"},
+        "7": {"lesson":"Science","teacher":"FatimeM"},
+        "9": {"lesson":"PE1","teacher":"SüleymanƏ"},
+        "11": {"lesson":"RaW","teacher":"FatimeM"}
+      }
+    },
+    "Grade 1B": {
+      "Monday": {
+        "1": {"lesson":"MathSL","teacher":"SəmaD / ŞehlaƏ"},
+        "3": {"lesson":"Turkish","teacher":"FidanN"},
+        "5": {"lesson":"Computing","teacher":"Comp. Lab SaraZ"},
+        "7": {"lesson":"Music","teacher":"KamranƏ"},
+        "9": {"lesson":"Eng G","teacher":""},
+        "11": {"lesson":"ŞehlaƏ","teacher":""},
+        "13": {"lesson":"RaW","teacher":"ŞehlaƏ"}
+      },
+      "Tuesday": {
+        "1": {"lesson":"Speaking","teacher":"ŞehlaƏ"},
+        "3": {"lesson":"PE1","teacher":"SüleymanƏ"},
+        "5": {"lesson":"Club1","teacher":"NəzrinH / SüleymanƏ / SaraZ / NuranəC / KamranƏ / Arzu Q"},
+        "7": {"lesson":"Math","teacher":""},
+        "9": {"lesson":"ŞehlaƏ","teacher":""},
+        "11": {"lesson":"Azerb","teacher":"SolmazM"},
+        "13": {"lesson":"EngSL","teacher":"ŞehlaƏ / Nigare S"}
+      },
+      "Wednesday": {
+        "1": {"lesson":"Eng G","teacher":""},
+        "3": {"lesson":"ŞehlaƏ","teacher":""},
+        "5": {"lesson":"Math","teacher":"ŞehlaƏ"},
+        "7": {"lesson":"GPersp","teacher":"Emilya S"},
+        "9": {"lesson":"Robotics","teacher":"Robotic roomArzu Q"},
+        "11": {"lesson":"Azerb","teacher":"SolmazM"},
+        "13": {"lesson":"SCulture","teacher":"ŞehlaƏ"}
+      },
+      "Thursday": {
+        "1": {"lesson":"Turkish","teacher":"FidanN"},
+        "3": {"lesson":"EngSL","teacher":"ŞehlaƏ / Nigare S"},
+        "5": {"lesson":"Arts","teacher":"NəzrinH"},
+        "7": {"lesson":"RaW","teacher":"ŞehlaƏ"},
+        "9": {"lesson":"EngSL","teacher":"ŞehlaƏ / Nigare S"},
+        "11": {"lesson":"RaW","teacher":"ŞehlaƏ"},
+        "13": {"lesson":"Science","teacher":"ŞehlaƏ"}
+      },
+      "Friday": {
+        "1": {"lesson":"Math","teacher":"ŞehlaƏ"},
+        "3": {"lesson":"Science","teacher":"ŞehlaƏ"},
+        "5": {"lesson":"MathSL","teacher":"SəmaD / ŞehlaƏ"},
+        "7": {"lesson":"Eng G","teacher":""},
+        "9": {"lesson":"ŞehlaƏ","teacher":""},
+        "11": {"lesson":"PE1","teacher":"SüleymanƏ"}
+      }
+    },
+     "Grade 2A": {
+      "Monday": {
+        "1": {"lesson":"Eng G","teacher":"Fəridə"},
+        "3": {"lesson":"Azerb","teacher":"SolmazM"},
+        "5": {"lesson":"RaW","teacher":"Fəridə"},
+        "7": {"lesson":"EngSL","teacher":"Arzu Q"},
+        "9": {"lesson":"GPersp","teacher":"Emilya S"},
+        "11": {"lesson":"PE1","teacher":"Sport hSalül leymanƏ"},
+        "13": {"lesson":"PE1","teacher":"SüleymanƏ"}
+      },
+      "Tuesday": {
+        "1": {"lesson":"Computing","teacher":"Comp. Lab SaraZ"},
+        "3": {"lesson":"RaW","teacher":"Fəridə"},
+        "5": {"lesson":"Club1","teacher":"NəzrinH / SüleymanƏ / SaraZ / NuranəC / KamranƏ / Arzu Q"},
+        "7": {"lesson":"Eng G","teacher":""},
+        "9": {"lesson":"Fəridə","teacher":""},
+        "11": {"lesson":"Arts","teacher":""},
+        "13": {"lesson":"NəzrinH","teacher":""}
+      },
+      "Wednesday": {
+        "1": {"lesson":"EngSL","teacher":"Arzu Q"},
+        "3": {"lesson":"Speaking","teacher":"Simuzər"},
+        "5": {"lesson":"Math","teacher":""},
+        "7": {"lesson":"Fəridə","teacher":""},
+        "9": {"lesson":"Turkish","teacher":"FidanN"},
+        "11": {"lesson":"German","teacher":"NərminX"},
+        "13": {"lesson":"Eng G","teacher":""},
+        "15": {"lesson":"Fəridə","teacher":""}
+      },
+      "Thursday": {
+        "1": {"lesson":"EngSL","teacher":"Arzu Q"},
+        "3": {"lesson":"Turkish","teacher":"FidanN"},
+        "5": {"lesson":"Math","teacher":""},
+        "7": {"lesson":"Fəridə","teacher":""},
+        "9": {"lesson":"Science","teacher":"KönülS"},
+        "11": {"lesson":"Music","teacher":"KamranƏ"},
+        "13": {"lesson":"RaW","teacher":"Fəridə"},
+        "15": {"lesson":"Azerb","teacher":"SolmazM"}
+      },
+      "Friday": {
+        "1": {"lesson":"EngSL","teacher":"Arzu Q"},
+        "3": {"lesson":"Robotics","teacher":"Robotic roomArzu Q"},
+        "5": {"lesson":"Science","teacher":""},
+        "7": {"lesson":"KönülS","teacher":""},
+        "9": {"lesson":"German","teacher":"NərminX"},
+        "11": {"lesson":"Math","teacher":"Fəridə"},
+        "13": {"lesson":"SCulture","teacher":"Fəridə"}
+      }
+    },
+    "Grade 2B": {
+      "Monday": {
+        "1": {"lesson":"Math","teacher":"Zemfira"},
+        "3": {"lesson":"Turkish","teacher":"FidanN"},
+        "5": {"lesson":"Science","teacher":""},
+        "7": {"lesson":"KönülS","teacher":""},
+        "9": {"lesson":"Math","teacher":"Zemfira"},
+        "11": {"lesson":"Speaking","teacher":"Simuzər"},
+        "13": {"lesson":"EngSL","teacher":"Arzu Q"},
+        "15": {"lesson":"EngSL","teacher":"Arzu Q"}
+      },
+      "Tuesday": {
+        "1": {"lesson":"SCulture","teacher":"Zemfira"},
+        "3": {"lesson":"Math","teacher":"Zemfira"},
+        "5": {"lesson":"Club1","teacher":"NəzrinH / SüleymanƏ / SaraZ / NuranəC / KamranƏ / Arzu Q"},
+        "7": {"lesson":"Computing","teacher":"Comp. Lab SaraZ"},
+        "9": {"lesson":"Math","teacher":""},
+        "11": {"lesson":"Zemfira","teacher":""},
+        "13": {"lesson":"EngSL","teacher":"Arzu Q"}
+      },
+      "Wednesday": {
+        "1": {"lesson":"Azerb","teacher":"SolmazM"},
+        "3": {"lesson":"Eng G","teacher":"Zemfira"},
+        "5": {"lesson":"Eng G","teacher":"Zemfira"},
+        "7": {"lesson":"German","teacher":"NərminX"},
+        "9": {"lesson":"PE1","teacher":"Sport hSalül leymanƏ"},
+        "11": {"lesson":"RaW","teacher":""},
+        "13": {"lesson":"Zemfira","teacher":""},
+        "15": {"lesson":"Azerb","teacher":"SolmazM"}
+      },
+      "Thursday": {
+        "1": {"lesson":"RaW","teacher":"Zemfira"},
+        "3": {"lesson":"Science","teacher":"KönülS"},
+        "5": {"lesson":"Turkish","teacher":"FidanN"},
+        "7": {"lesson":"Music","teacher":"KamranƏ"},
+        "9": {"lesson":"Eng G","teacher":"Zemfira"},
+        "11": {"lesson":"Eng G","teacher":""},
+        "13": {"lesson":"Zemfira","teacher":""},
+        "15": {"lesson":"GPersp","teacher":"Emilya S"}
+      },
+      "Friday": {
+        "1": {"lesson":"Eng G","teacher":"Zemfira"},
+        "3": {"lesson":"Math","teacher":"Zemfira"},
+        "5": {"lesson":"EngSL","teacher":"Arzu Q"},
+        "7": {"lesson":"German","teacher":"NərminX"},
+        "9": {"lesson":"PE1","teacher":"Sport hSalül leymanƏ"},
+        "11": {"lesson":"Arts","teacher":""},
+        "13": {"lesson":"NəzrinH","teacher":""},
+        "15": {"lesson":"Robotics","teacher":"Robotic roomArzu Q"}
+      }
+    },
+    "Grade 3A": {
+      "Monday": {
+        "1": {"lesson":"EngSL","teacher":"Emilya S / Simuzər"},
+        "3": {"lesson":"Music","teacher":"KamranƏ"},
+        "5": {"lesson":"Math","teacher":""},
+        "7": {"lesson":"MahirəM","teacher":""},
+        "9": {"lesson":"Turkish","teacher":"FidanN"},
+        "11": {"lesson":"Computing","teacher":"Comp. Lab SaraZ"},
+        "13": {"lesson":"Azerb","teacher":"SolmazM"},
+        "15": {"lesson":"Eng G","teacher":"Simuzər"}
+      },
+      "Tuesday": {
+        "1": {"lesson":"Math","teacher":"MahirəM"},
+        "3": {"lesson":"Science","teacher":"VidadiQ"},
+        "5": {"lesson":"EngSL","teacher":"Emilya S / Simuzər"},
+        "7": {"lesson":"German","teacher":"NərminX"},
+        "9": {"lesson":"Arts","teacher":""},
+        "11": {"lesson":"NuranəC","teacher":""},
+        "13": {"lesson":"Eng G","teacher":"Simuzər"}
+      },
+      "Wednesday": {
+        "1": {"lesson":"Science","teacher":"VidadiQ"},
+        "3": {"lesson":"Science","teacher":"VidadiQ"},
+        "5": {"lesson":"Club2","teacher":"SaraZ / KamranƏ / NəzrinH / NuranəC / Arzu Q / SolmazM / SərxanM"},
+        "7": {"lesson":"Robotics","teacher":"Robotic roomSaraZ"},
+        "9": {"lesson":"RaW","teacher":"Simuzər"},
+        "11": {"lesson":"SCulture","teacher":"Simuzər"},
+        "13": {"lesson":"Math","teacher":"MahirəM"}
+      },
+      "Thursday": {
+        "1": {"lesson":"German","teacher":"NərminX"},
+        "3": {"lesson":"GPersp","teacher":"Emilya S"},
+        "5": {"lesson":"Eng G","teacher":""},
+        "7": {"lesson":"Simuzər","teacher":""},
+        "9": {"lesson":"EngSL","teacher":"Emilya S / Simuzər"},
+        "11": {"lesson":"PE1","teacher":"Sport hSalül leymanƏ"},
+        "13": {"lesson":"PE1","teacher":"Sport hSalül leymanƏ"},
+        "15": {"lesson":"Turkish","teacher":"FidanN"}
+      },
+      "Friday": {
+        "1": {"lesson":"Eng G","teacher":"Simuzər"},
+        "3": {"lesson":"Science","teacher":"VidadiQ"},
+        "5": {"lesson":"Math","teacher":"MahirəM"},
+        "7": {"lesson":"Eng G","teacher":"Simuzər"},
+        "9": {"lesson":"RaW","teacher":"Simuzər"},
+        "11": {"lesson":"Speaking","teacher":"Simuzər"},
+        "13": {"lesson":"Azerb","teacher":"SolmazM"}
+      }
+    },
+    "Grade 3B": {
+      "Monday": {
+        "1": {"lesson":"Eng G","teacher":"AyselA"},
+        "3": {"lesson":"Eng G","teacher":"AyselA"},
+        "5": {"lesson":"Arts","teacher":""},
+        "7": {"lesson":"NuranəC","teacher":""},
+        "9": {"lesson":"Science","teacher":"VidadiQ"},
+        "11": {"lesson":"Math","teacher":"MahirəM"},
+        "13": {"lesson":"RaW","teacher":"AyselA"}
+      },
+      "Tuesday": {
+        "1": {"lesson":"Azerb","teacher":"SolmazM"},
+        "3": {"lesson":"German","teacher":"NərminX"},
+        "5": {"lesson":"Eng G","teacher":""},
+        "7": {"lesson":"AyselA","teacher":""},
+        "9": {"lesson":"Math","teacher":"MahirəM"},
+        "11": {"lesson":"Computing","teacher":"Comp. Lab SaraZ"},
+        "13": {"lesson":"EngSL","teacher":"AyselA"},
+        "15": {"lesson":"EngSL","teacher":"AyselA"}
+      },
+      "Wednesday": {
+        "1": {"lesson":"Robotics","teacher":"Robotic roomSaraZ"},
+        "3": {"lesson":"Turkish","teacher":"FidanN"},
+        "5": {"lesson":"Club2","teacher":"SaraZ / KamranƏ / NəzrinH / NuranəC / Arzu Q / SolmazM / SərxanM"},
+        "7": {"lesson":"Science","teacher":"VidadiQ"},
+        "9": {"lesson":"Sport hall","teacher":""},
+        "11": {"lesson":"PE1","teacher":"SüleymanƏ"},
+        "13": {"lesson":"Eng G","teacher":"AyselA"}
+      },
+      "Thursday": {
+        "1": {"lesson":"Science","teacher":"VidadiQ"},
+        "3": {"lesson":"EngSL","teacher":"AyselA"},
+        "5": {"lesson":"Turkish","teacher":"FidanN"},
+        "7": {"lesson":"Azerb","teacher":"SolmazM"},
+        "9": {"lesson":"Math","teacher":"MahirəM"},
+        "11": {"lesson":"Speaking","teacher":"Simuzər"}
+      },
+      "Friday": {
+        "1": {"lesson":"GPersp","teacher":"Emilya S"},
+        "3": {"lesson":"German","teacher":"NərminX"},
+        "5": {"lesson":"SCulture","teacher":"AyselA"},
+        "7": {"lesson":"Eng G","teacher":"AyselA"},
+        "9": {"lesson":"Math","teacher":"MahirəM"},
+        "11": {"lesson":"EngSL","teacher":"AyselA"},
+        "13": {"lesson":"RaW","teacher":"AyselA"},
+        "15": {"lesson":"Music","teacher":"KamranƏ"}
+      }
+    },
+    "Grade 4A": {
+      "Monday": {
+        "1": {"lesson":"Eng G","teacher":"Laləİ"},
+        "3": {"lesson":"Robotics","teacher":"Robotic roomSaraZ"},
+        "5": {"lesson":"German","teacher":"NərminX"},
+        "7": {"lesson":"PE1","teacher":"Sport hall SərxanM"},
+        "9": {"lesson":"Music","teacher":"KamranƏ"},
+        "11": {"lesson":"Computing","teacher":"Comp. Lab SaraZ"},
+        "13": {"lesson":"GPersp","teacher":"Emilya S"}
+      },
+      "Tuesday": {
+        "1": {"lesson":"Turkish","teacher":"MuhammedK"},
+        "3": {"lesson":"RaW","teacher":"Laləİ"},
+        "5": {"lesson":"Math","teacher":"MahirəM"},
+        "7": {"lesson":"EngSL","teacher":"Laləİ"},
+        "9": {"lesson":"Turkish","teacher":"MuhammedK"},
+        "11": {"lesson":"Azerb","teacher":"SolmazM"}
+      },
+      "Wednesday": {
+        "1": {"lesson":"Math","teacher":""},
+        "3": {"lesson":"MahirəM","teacher":""},
+        "5": {"lesson":"Club2","teacher":"SaraZ / KamranƏ / NəzrinH / NuranəC / Arzu Q / SolmazM / SərxanM"},
+        "7": {"lesson":"Eng G","teacher":"Laləİ"},
+        "9": {"lesson":"Science","teacher":"VidadiQ"},
+        "11": {"lesson":"Speaking","teacher":"Simuzər"}
+      },
+      "Thursday": {
+        "1": {"lesson":"Math","teacher":""},
+        "3": {"lesson":"MahirəM","teacher":""},
+        "5": {"lesson":"Eng G","teacher":"Laləİ"},
+        "7": {"lesson":"RaW","teacher":"Laləİ"},
+        "9": {"lesson":"Science","teacher":"VidadiQ"},
+        "11": {"lesson":"Eng G","teacher":"Laləİ"}
+      },
+      "Friday": {
+        "1": {"lesson":"German","teacher":"NərminX"},
+        "3": {"lesson":"Azerb","teacher":"SolmazM"},
+        "5": {"lesson":"EngSL","teacher":"Laləİ"},
+        "7": {"lesson":"Eng G","teacher":"Laləİ"},
+        "9": {"lesson":"Arts","teacher":"NuranəC"},
+        "11": {"lesson":"SCulture","teacher":"Laləİ"}
+      }
+    },
+    "Grade 4B": {
+      "Monday": {
+        "1": {"lesson":"Computing","teacher":"Comp. Lab SaraZ"},
+        "3": {"lesson":"German","teacher":"NərminX"},
+        "5": {"lesson":"EngSL","teacher":"Nigar X"},
+        "7": {"lesson":"Eng G","teacher":"Nigar X"},
+        "9": {"lesson":"Speaking","teacher":"Simuzər"},
+        "11": {"lesson":"Azerb","teacher":"SolmazM"},
+        "13": {"lesson":"Science","teacher":"VidadiQ"}
+      },
+      "Tuesday": {
+        "1": {"lesson":"Eng G","teacher":""},
+        "3": {"lesson":"Nigar X","teacher":""},
+        "5": {"lesson":"Turkish","teacher":"MuhammedK"},
+        "7": {"lesson":"German","teacher":"NərminX"},
+        "9": {"lesson":"EngSL","teacher":"Nigar X"},
+        "11": {"lesson":"Math","teacher":""},
+        "13": {"lesson":"MahirəM","teacher":""},
+        "15": {"lesson":"Robotics","teacher":"Robotic roomSaraZ"}
+      },
+      "Wednesday": {
+        "1": {"lesson":"PE1","teacher":"Sport hall SərxanM"},
+        "3": {"lesson":"PE1","teacher":"Sport hall SərxanM"},
+        "5": {"lesson":"Club2","teacher":"SaraZ / KamranƏ / NəzrinH / NuranəC / Arzu Q / SolmazM / SərxanM"},
+        "7": {"lesson":"Music","teacher":"KamranƏ"},
+        "9": {"lesson":"Math","teacher":""},
+        "11": {"lesson":"MahirəM","teacher":""},
+        "13": {"lesson":"RaW","teacher":"Nigar X"}
+      },
+      "Thursday": {
+        "1": {"lesson":"Azerb","teacher":"SolmazM"},
+        "3": {"lesson":"EngSL","teacher":"Nigar X"},
+        "5": {"lesson":"Arts","teacher":"NuranəC"},
+        "7": {"lesson":"Turkish","teacher":"MuhammedK"},
+        "9": {"lesson":"Eng G","teacher":""},
+        "11": {"lesson":"Nigar X","teacher":""},
+        "13": {"lesson":"RaW","teacher":"Nigar X"}
+      },
+      "Friday": {
+        "1": {"lesson":"Eng G","teacher":"Nigar X"},
+        "3": {"lesson":"EngSL","teacher":"Nigar X"},
+        "5": {"lesson":"Science","teacher":"VidadiQ"},
+        "7": {"lesson":"SCulture","teacher":"Nigar X"},
+        "9": {"lesson":"Math","teacher":""},
+        "11": {"lesson":"MahirəM","teacher":""},
+        "13": {"lesson":"GPersp","teacher":"Emilya S"}
+      }
+    },
+    "Grade 5A": {
+      "Monday": {
+        "1": {"lesson":"AzHistory","teacher":"NigarS"},
+        "3": {"lesson":"Speaking","teacher":"Səadət"},
+        "5": {"lesson":"Math","teacher":""},
+        "7": {"lesson":"Kəmalə","teacher":""},
+        "9": {"lesson":"Robotics","teacher":"Robotic roomMroəommmədK"},
+        "11": {"lesson":"Turkish","teacher":"MuhammedK"},
+        "13": {"lesson":"German","teacher":"NərminX"},
+        "15": {"lesson":"Eng G","teacher":"Səadət"}
+      },
+      "Tuesday": {
+        "1": {"lesson":"Azerb","teacher":"MüjganF"},
+        "3": {"lesson":"Music","teacher":"KamranƏ"},
+        "5": {"lesson":"Science","teacher":""},
+        "7": {"lesson":"NigarA","teacher":""},
+        "9": {"lesson":"Math","teacher":"Kəmalə"},
+        "11": {"lesson":"Eng G","teacher":"Səadət"},
+        "13": {"lesson":"Eng G","teacher":"Səadət"},
+        "15": {"lesson":"Turkish","teacher":"MuhammedK"}
+      },
+      "Wednesday": {
+        "1": {"lesson":"Azerb","teacher":"MüjganF"},
+        "3": {"lesson":"GPersp","teacher":"Emilya S"},
+        "5": {"lesson":"EngSL","teacher":""},
+        "7": {"lesson":"Səadət","teacher":""},
+        "9": {"lesson":"German","teacher":"NərminX"},
+        "11": {"lesson":"Science","teacher":""},
+        "13": {"lesson":"NigarA","teacher":""},
+        "15": {"lesson":"AzHistory","teacher":"NigarS"}
+      },
+      "Thursday": {
+        "1": {"lesson":"Sport hall","teacher":""},
+        "3": {"lesson":"PE2","teacher":""},
+        "5": {"lesson":"SərxanM","teacher":""},
+        "7": {"lesson":"Geog","teacher":""},
+        "9": {"lesson":"NigarS","teacher":""},
+        "11": {"lesson":"Eng G","teacher":"Səadət"},
+        "13": {"lesson":"Math","teacher":""},
+        "15": {"lesson":"Kəmalə","teacher":""},
+        "17": {"lesson":"SCulture","teacher":"Səadət"}
+      },
+      "Friday": {
+        "1": {"lesson":"RaW","teacher":"Səadət"},
+        "3": {"lesson":"Math","teacher":"Kəmalə"},
+        "5": {"lesson":"Club3","teacher":"KamranƏ / NəzrinH / SərxanM / MəmmədK / NuranəC / SolmazM"},
+        "7": {"lesson":"Arts","teacher":"NuranəC"},
+        "9": {"lesson":"Eng G","teacher":""},
+        "11": {"lesson":"Səadət","teacher":""},
+        "13": {"lesson":"Computing","teacher":"Comp. LMabəmmədK"}
+      }
+    },
+    "Grade 5B": {
+      "Monday": {
+        "1": {"lesson":"Azerb","teacher":"MüjganF"},
+        "3": {"lesson":"Geog","teacher":"NigarS"},
+        "5": {"lesson":"AzHistory","teacher":"NigarS"},
+        "7": {"lesson":"Turkish","teacher":"MuhammedK"},
+        "9": {"lesson":"RaW","teacher":"GülnarəS"},
+        "11": {"lesson":"Math","teacher":""},
+        "13": {"lesson":"Kəmalə","teacher":""},
+        "15": {"lesson":"Robotics","teacher":"MəmmədK"}
+      },
+      "Tuesday": {
+        "1": {"lesson":"German","teacher":"NərminX"},
+        "3": {"lesson":"Geog","teacher":"NigarS"},
+        "5": {"lesson":"Math","teacher":"Kəmalə"},
+        "7": {"lesson":"Sport hall","teacher":""},
+        "9": {"lesson":"PE2","teacher":""},
+        "11": {"lesson":"SərxanM","teacher":""},
+        "13": {"lesson":"AzHistory","teacher":"NigarS"},
+        "15": {"lesson":"Music","teacher":"KamranƏ"}
+      },
+      "Wednesday": {
+        "1": {"lesson":"Science","teacher":"NigarA"},
+        "3": {"lesson":"Science","teacher":"NigarA"},
+        "5": {"lesson":"EngSL","teacher":"GülnarəS"},
+        "7": {"lesson":"Eng G","teacher":"GülnarəS"},
+        "9": {"lesson":"Math","teacher":"Kəmalə"},
+        "11": {"lesson":"GPersp","teacher":"Emilya S"}
+      },
+      "Thursday": {
+        "1": {"lesson":"Speaking","teacher":"Səadət"},
+        "3": {"lesson":"Computing","teacher":"Comp. LMabəmmədK"},
+        "5": {"lesson":"Eng G","teacher":"GülnarəS"},
+        "7": {"lesson":"German","teacher":"NərminX"},
+        "9": {"lesson":"Azerb","teacher":"MüjganF"},
+        "11": {"lesson":"Turkish","teacher":"MuhammedK"},
+        "13": {"lesson":"SCulture","teacher":"KönülS"}
+      },
+      "Friday": {
+        "1": {"lesson":"Eng G","teacher":""},
+        "3": {"lesson":"GülnarəS","teacher":""},
+        "5": {"lesson":"Club3","teacher":"KamranƏ / NəzrinH / SərxanM / MəmmədK / NuranəC / SolmazM"},
+        "7": {"lesson":"Math","teacher":"Kəmalə"},
+        "9": {"lesson":"Science","teacher":""},
+        "11": {"lesson":"NigarA","teacher":""},
+        "13": {"lesson":"Arts","teacher":"NuranəC"}
+      }
+    },
+    "Grade 6A": {
+      "Monday": {
+        "1": {"lesson":"Math","teacher":"Kəmalə"},
+        "3": {"lesson":"Math","teacher":"Kəmalə"},
+        "5": {"lesson":"Speaking","teacher":"AyselA"},
+        "7": {"lesson":"RaW","teacher":"Səadət"},
+        "9": {"lesson":"AzHistory","teacher":"NigarS"},
+        "11": {"lesson":"Azerb","teacher":"MüjganF"},
+        "13": {"lesson":"Eng G","teacher":"Zemfira"}
+      },
+      "Tuesday": {
+        "1": {"lesson":"W History","teacher":"HəmidQ"},
+        "3": {"lesson":"AzHistory","teacher":"NigarS"},
+        "5": {"lesson":"Eng G","teacher":"Zemfira"},
+        "7": {"lesson":"Robotics","teacher":"Robotic roomMroəommmədK"},
+        "9": {"lesson":"GPersp","teacher":"AfetG"},
+        "11": {"lesson":"Russian","teacher":"TamaraC"},
+        "13": {"lesson":"Arts","teacher":"NuranəC"}
+      },
+      "Wednesday": {
+        "1": {"lesson":"Math","teacher":""},
+        "3": {"lesson":"Kəmalə","teacher":""},
+        "5": {"lesson":"Computing","teacher":"Comp. Lab MəmmədK"},
+        "7": {"lesson":"SCulture","teacher":"KönülS"},
+        "9": {"lesson":"Science","teacher":"SabinaY"},
+        "11": {"lesson":"Turkish","teacher":"MuhammedK"}
+      },
+      "Thursday": {
+        "1": {"lesson":"Math","teacher":""},
+        "3": {"lesson":"Kəmalə","teacher":""},
+        "5": {"lesson":"Science","teacher":"SabinaY"},
+        "7": {"lesson":"Eng G","teacher":"Zemfira"},
+        "9": {"lesson":"PE2","teacher":"Sport hall SərxanM"},
+        "11": {"lesson":"Science","teacher":"SabinaY"},
+        "13": {"lesson":"Geog","teacher":"NigarS"},
+        "15": {"lesson":"Russian","teacher":"TamaraC"}
+      },
+      "Friday": {
+        "1": {"lesson":"PE2","teacher":"Sport hall SərxanM"},
+        "3": {"lesson":"Geog","teacher":"NigarS"},
+        "5": {"lesson":"Club3","teacher":"KamranƏ / NəzrinH / SərxanM / MəmmədK / NuranəC / SolmazM"},
+        "7": {"lesson":"Azerb","teacher":"MüjganF"},
+        "9": {"lesson":"Eng G","teacher":""},
+        "11": {"lesson":"Zemfira","teacher":""},
+        "13": {"lesson":"Turkish","teacher":"MuhammedK"}
+      }
+    },
+"Grade 6B": {
+      "Monday": {
+        "1": {"lesson":"PE2","teacher":"Sport hall SərxanM"},
+        "3": {"lesson":"Azerb","teacher":"MüjganF"},
+        "5": {"lesson":"Robotics","teacher":"Robotic MroəommmədK"},
+        "7": {"lesson":"AzHistory","teacher":"NigarS"},
+        "9": {"lesson":"Science","teacher":"SabinaY"},
+        "11": {"lesson":"Eng G","teacher":"AyselA"},
+        "13": {"lesson":"Arts","teacher":"NuranəC"}
+      },
+      "Tuesday": {
+        "1": {"lesson":"Math","teacher":""},
+        "3": {"lesson":"Kəmalə","teacher":""},
+        "5": {"lesson":"Science","teacher":"SabinaY"},
+        "7": {"lesson":"Eng G","teacher":"AyselA"},
+        "9": {"lesson":"Eng G","teacher":"AyselA"},
+        "11": {"lesson":"SCulture","teacher":"KönülS"},
+        "13": {"lesson":"Russian","teacher":"TamaraC"}
+      },
+      "Wednesday": {
+        "1": {"lesson":"Eng G","teacher":"AyselA"},
+        "3": {"lesson":"Turkish","teacher":"MuhammedK"},
+        "5": {"lesson":"Math","teacher":"Kəmalə"},
+        "7": {"lesson":"RaW","teacher":"Səadət"},
+        "9": {"lesson":"Geog","teacher":""},
+        "11": {"lesson":"NigarS","teacher":""},
+        "13": {"lesson":"PE2","teacher":"Sport hall SərxanM"}
+      },
+      "Thursday": {
+        "1": {"lesson":"W History","teacher":"HəmidQ"},
+        "3": {"lesson":"Azerb","teacher":"MüjganF"},
+        "5": {"lesson":"Math","teacher":"Kəmalə"},
+        "7": {"lesson":"Computing","teacher":"Comp. LMabəmmədK"},
+        "9": {"lesson":"Russian","teacher":"TamaraC"},
+        "11": {"lesson":"GPersp","teacher":"AfetG"},
+        "13": {"lesson":"Speaking","teacher":"AyselA"}
+      },
+      "Friday": {
+        "1": {"lesson":"Turkish","teacher":"MuhammedK"},
+        "3": {"lesson":"Computing","teacher":"Comp. LMabəmmədK"},
+        "5": {"lesson":"Club3","teacher":"KamranƏ / NəzrinH / SərxanM / MəmmədK / NuranəC / SolmazM"},
+        "7": {"lesson":"AzHistory","teacher":"NigarS"},
+        "9": {"lesson":"Math","teacher":""},
+        "11": {"lesson":"Kəmalə","teacher":""},
+        "13": {"lesson":"Eng G","teacher":"AyselA"}
+      }
+    },
+    "Grade 7A": {
+      "Monday": {
+        "1": {"lesson":"Eng G","teacher":"GülnarəS"},
+        "3": {"lesson":"Eng G","teacher":"GülnarəS"},
+        "5": {"lesson":"Science","teacher":"SabinaY"},
+        "7": {"lesson":"Science","teacher":"SabinaY"},
+        "9": {"lesson":"Turkish","teacher":"MuhammedK"},
+        "11": {"lesson":"Math","teacher":"AydanB"},
+        "13": {"lesson":"Azerb","teacher":"MüjganF"},
+        "15": {"lesson":"SCulture","teacher":"KönülS"}
+      },
+      "Tuesday": {
+        "1": {"lesson":"Science","teacher":"SabinaY"},
+        "3": {"lesson":"Eng G","teacher":"GülnarəS"},
+        "5": {"lesson":"PE2","teacher":"Sport hall SərxanM"},
+        "7": {"lesson":"Math","teacher":"AydanB"},
+        "9": {"lesson":"Math","teacher":"AydanB"},
+        "11": {"lesson":"GPersp","teacher":"AfetG"},
+        "13": {"lesson":"Azerb","teacher":"MüjganF"}
+      },
+      "Wednesday": {
+        "1": {"lesson":"Math","teacher":"AydanB"},
+        "3": {"lesson":"AzHistory","teacher":"NigarS"},
+        "5": {"lesson":"Turkish","teacher":"MuhammedK"},
+        "7": {"lesson":"Club4","teacher":"KamranƏ / MəmmədK / NəzrinH / SərxanM / NuranəC"},
+        "9": {"lesson":"Geog","teacher":"XanımC"}
+      },
+      "Thursday": {
+        "1": {"lesson":"Eng G","teacher":"GülnarəS"},
+        "3": {"lesson":"Azerb","teacher":"MüjganF"},
+        "5": {"lesson":"Russian","teacher":"TamaraC"},
+        "7": {"lesson":"Russian","teacher":"TamaraC"},
+        "9": {"lesson":"W History","teacher":"HəmidQ"},
+        "11": {"lesson":"W History","teacher":"HəmidQ"},
+        "13": {"lesson":"Geog","teacher":"XanımC"},
+        "15": {"lesson":"Robotics","teacher":"Robotic MroəommmədK"}
+      },
+      "Friday": {
+        "1": {"lesson":"Science","teacher":"SabinaY"},
+        "3": {"lesson":"Eng G","teacher":""},
+        "5": {"lesson":"Math","teacher":"AydanB"},
+        "7": {"lesson":"Computing","teacher":"Comp. LMabəmmədK"},
+        "9": {"lesson":"Computing","teacher":"Comp. LMabəmmədK"},
+        "11": {"lesson":"Speaking","teacher":"Nigar X"}
+      }
+    },
+    "Grade 7B": {
+      "Monday": {
+        "1": {"lesson":"Turkish","teacher":"MuhammedK"},
+        "3": {"lesson":"SCulture","teacher":"KönülS"},
+        "5": {"lesson":"Math","teacher":"AydanB"},
+        "7": {"lesson":"Math","teacher":"AydanB"},
+        "9": {"lesson":"Azerb","teacher":"MüjganF"},
+        "11": {"lesson":"Robotics","teacher":"Robotic MroəommmədK"},
+        "13": {"lesson":"Eng G","teacher":"Nigar X"}
+      },
+      "Tuesday": {
+        "1": {"lesson":"Russian","teacher":"TamaraC"},
+        "3": {"lesson":"Azerb","teacher":"MüjganF"},
+        "5": {"lesson":"Math","teacher":"AydanB"},
+        "7": {"lesson":"W History","teacher":"HəmidQ"},
+        "9": {"lesson":"W History","teacher":"HəmidQ"},
+        "11": {"lesson":"Computing","teacher":"Comp. Lab MəmmədK"}
+      },
+      "Wednesday": {
+        "1": {"lesson":"Science","teacher":"SabinaY"},
+        "3": {"lesson":"Eng G","teacher":""},
+        "5": {"lesson":"Nigar X","teacher":""},
+        "7": {"lesson":"GPersp","teacher":"AfetG"},
+        "9": {"lesson":"Club4","teacher":"KamranƏ / MəmmədK / NəzrinH / SərxanM / NuranəC"},
+        "11": {"lesson":"Azerb","teacher":"MüjganF"}
+      },
+      "Thursday": {
+        "1": {"lesson":"Science","teacher":"SabinaY"},
+        "3": {"lesson":"Eng G","teacher":""},
+        "5": {"lesson":"Nigar X","teacher":""},
+        "7": {"lesson":"Russian","teacher":"TamaraC"},
+        "9": {"lesson":"PE2","teacher":""},
+        "11": {"lesson":"SərxanM","teacher":""},
+        "13": {"lesson":"Turkish","teacher":"MuhammedK"}
+      },
+      "Friday": {
+        "1": {"lesson":"Geog","teacher":""},
+        "3": {"lesson":"XanımC","teacher":""},
+        "5": {"lesson":"Math","teacher":"AydanB"},
+        "7": {"lesson":"Science","teacher":"SabinaY"},
+        "9": {"lesson":"Speaking","teacher":"Nigar X"},
+        "11": {"lesson":"AzHistory","teacher":"NigarS"}
+      }
+    },
+    "Grade 8A": {
+      "Monday": {
+        "1": {"lesson":"Math","teacher":""},
+        "3": {"lesson":"AydanB","teacher":""},
+        "5": {"lesson":"Turkish","teacher":"MuhammedK"},
+        "7": {"lesson":"Geog","teacher":"XanımC"},
+        "9": {"lesson":"Physics","teacher":"NigarA"},
+        "11": {"lesson":"Eng G","teacher":"Səadət"},
+        "13": {"lesson":"Eng G","teacher":"Səadət"},
+        "15": {"lesson":"PE2","teacher":"Sport hall SərxanM"}
+      },
+      "Tuesday": {
+        "1": {"lesson":"Eng G","teacher":"Səadət"},
+        "3": {"lesson":"Russian","teacher":"TamaraC"},
+        "5": {"lesson":"Russian","teacher":"TamaraC"},
+        "7": {"lesson":"W History","teacher":"HəmidQ"},
+        "9": {"lesson":"Biology","teacher":""},
+        "11": {"lesson":"VidadiQ","teacher":""},
+        "13": {"lesson":"Azerb","teacher":"MüjganF"},
+        "15": {"lesson":"Physics","teacher":"NigarA"}
+      },
+      "Wednesday": {
+        "1": {"lesson":"AzHistory","teacher":"NigarS"},
+        "3": {"lesson":"Computing","teacher":"Comp. LMabəmmədK"},
+        "5": {"lesson":"Math","teacher":"AydanB"},
+        "7": {"lesson":"Azerb","teacher":"MüjganF"},
+        "9": {"lesson":"Chemistry","teacher":"SabinaY"},
+        "11": {"lesson":"Club4","teacher":"KamranƏ / MəmmədK / NəzrinH / SərxanM / NuranəC"},
+        "13": {"lesson":"Robotics","teacher":"Robotic MroəommmədK"}
+      },
+      "Thursday": {
+        "1": {"lesson":"Math","teacher":"AydanB"},
+        "3": {"lesson":"Turkish","teacher":"MuhammedK"},
+        "5": {"lesson":"W History","teacher":"HəmidQ"},
+        "7": {"lesson":"GPersp","teacher":"AfetG"},
+        "9": {"lesson":"Eng G","teacher":"Səadət"},
+        "11": {"lesson":"Computing","teacher":"Comp. LMabəmmədK"},
+        "13": {"lesson":"Azerb","teacher":"MüjganF"}
+      },
+      "Friday": {
+        "1": {"lesson":"AzHistory","teacher":"NigarS"},
+        "3": {"lesson":"PE2","teacher":"Sport hall SərxanM"},
+        "5": {"lesson":"Eng G","teacher":"Səadət"},
+        "7": {"lesson":"Geog","teacher":"XanımC"},
+        "9": {"lesson":"Math","teacher":"AydanB"},
+        "11": {"lesson":"Chemistry","teacher":"SabinaY"},
+        "13": {"lesson":"SCultu re","teacher":"KönülS"}
+      }
+    },
+    "Grade 9": {
+    "Blok 1": {
+      "Monday": {
+        "1": {"lesson":"Chemistry (I)","teacher":"SabinaY"},
+        "3": {"lesson":"Eng G","teacher":"Laləİ"},
+        "5": {"lesson":"Eng G","teacher":"Laləİ"},
+        "7": {"lesson":"Math","teacher":"AydanB"},
+        "9": {"lesson":"PE2","teacher":"SərxanM"},
+        "11": {"lesson":"Azerb","teacher":"MüjganF"}
+      },
+      "Tuesday": {
+        "1": {"lesson":"Math","teacher":"AydanB"},
+        "3": {"lesson":"Math","teacher":"AydanB"},
+        "5": {"lesson":"Biology (I)","teacher":"VidadiQ"},
+        "7": {"lesson":"Biology (I)","teacher":"VidadiQ"},
+        "9": {"lesson":"Turkish","teacher":"MuhammedK"},
+        "11": {"lesson":"Russian","teacher":"TamaraC"},
+        "13": {"lesson":"Chemistry (I)","teacher":"SabinaY"}
+      },
+      "Wednesday": {
+        "1": {"lesson":"Eng G","teacher":"Laləİ"},
+        "3": {"lesson":"Azerb","teacher":"MüjganF"},
+        "5": {"lesson":"Physics (I)","teacher":"NigarA"},
+        "7": {"lesson":"Physics (I)","teacher":"NigarA"},
+        "9": {"lesson":"AzHistory","teacher":"NigarS"},
+        "11": {"lesson":"Math","teacher":"AydanB"},
+        "13": {"lesson":"Math","teacher":"AydanB"},
+        "15": {"lesson":"Eng G","teacher":"Laləİ"}
+      },
+      "Thursday": {
+        "1": {"lesson":"Russian","teacher":"TamaraC"},
+        "3": {"lesson":"Biology (I)","teacher":"VidadiQ"},
+        "5": {"lesson":"Math","teacher":"AydanB"},
+        "7": {"lesson":"Turkish","teacher":"MuhammedK"},
+        "9": {"lesson":"Physics (I)","teacher":"NigarA"},
+        "11": {"lesson":"Physics (I)","teacher":"NigarA"}
+      },
+      "Friday": {
+        "1": {"lesson":"Math","teacher":"AydanB"},
+        "3": {"lesson":"Azerb","teacher":"MüjganF"},
+        "5": {"lesson":"Azerb","teacher":"MüjganF"},
+        "7": {"lesson":"SCulture","teacher":"KönülS"},
+        "9": {"lesson":"Eng G","teacher":""},
+        "11": {"lesson":"Laləİ","teacher":""},
+        "13": {"lesson":"German","teacher":"NərminX"}
+      }
+    },
+    "Blok 2": {
+      "Monday": {"same_as":"Blok 1"},
+      "Tuesday": {
+        "5": {"lesson":"ICT (I)","teacher":"MəmmədK"},
+        "7": {"lesson":"ICT (I)","teacher":"MəmmədK"}
+      },
+      "Thursday": {
+        "3": {"lesson":"ICT (I)","teacher":"MəmmədK"}
+      }
+    },
+    "Blok 3&4": {
+      "Monday": {
+        "1": {"lesson":"Geog","teacher":"XanımC"},
+        "3": {"lesson":"Geog","teacher":"XanımC"},
+        "5": {"lesson":"Eng G","teacher":"Laləİ"},
+        "7": {"lesson":"Eng G","teacher":"Laləİ"},
+        "9": {"lesson":"Math","teacher":"AydanB"},
+        "11": {"lesson":"PE2","teacher":"SərxanM"},
+        "13": {"lesson":"Azerb","teacher":"MüjganF"}
+      },
+      "Tuesday": {
+        "1": {"lesson":"Math","teacher":"AydanB"},
+        "3": {"lesson":"Math","teacher":"AydanB"},
+        "5": {"lesson":"Economics","teacher":"AfetG"},
+        "7": {"lesson":"Economics","teacher":"AfetG"},
+        "9": {"lesson":"Turkish","teacher":"MuhammedK"},
+        "11": {"lesson":"Russian","teacher":"TamaraC"},
+        "13": {"lesson":"WH(I)","teacher":"HəmidQ"}
+      },
+      "Wednesday": {
+        "1": {"lesson":"Eng G","teacher":"Laləİ"},
+        "3": {"lesson":"Azerb","teacher":"MüjganF"},
+        "5": {"lesson":"Economics","teacher":"AfetG"},
+        "7": {"lesson":"AzHistory","teacher":"NigarS"},
+        "9": {"lesson":"Math","teacher":"AydanB"},
+        "11": {"lesson":"Math","teacher":"AydanB"},
+        "13": {"lesson":"Eng G","teacher":"Laləİ"}
+      },
+      "Thursday": {
+        "1": {"lesson":"Russian","teacher":"TamaraC"},
+        "3": {"lesson":"Geog","teacher":"XanımC"},
+        "5": {"lesson":"Geog","teacher":"XanımC"},
+        "7": {"lesson":"Math","teacher":"AydanB"},
+        "9": {"lesson":"Turkish","teacher":"MuhammedK"},
+        "11": {"lesson":"WH(I)","teacher":"HəmidQ"},
+        "13": {"lesson":"WH(I)","teacher":"HəmidQ"}
+      },
+      "Friday": {"same_as":"Blok 1 Friday"}
+    }
+  }
+
+  }
+}

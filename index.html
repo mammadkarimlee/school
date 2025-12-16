@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="az">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Sinif — Real vaxt Cədvəl</title>
+    <style>
+      :root {
+        --bg: #0f1724;
+        --card: #0b1220;
+        --accent: #ffcc00;
+        --muted: #98a0b3;
+        --light: #e6eef8;
+      }
+      body {
+        margin: 0;
+        font-family: Inter, Arial, Helvetica, sans-serif;
+        background: linear-gradient(180deg, #071022 0%, #071a2a 100%);
+        color: var(--light);
+      }
+      header {
+        padding: 18px 22px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+        display: flex;
+        align-items: center;
+        gap: 16px;
+      }
+      h1 {
+        margin: 0;
+        font-size: 20px;
+        font-weight: 600;
+      }
+      .container {
+        display: grid;
+        grid-template-columns: 1fr 520px;
+        gap: 18px;
+        padding: 18px;
+        align-items: start;
+      }
+      .panel {
+        background: rgba(255, 255, 255, 0.03);
+        padding: 16px;
+        border-radius: 10px;
+        box-shadow: 0 6px 18px rgba(2, 6, 23, 0.6);
+      }
+      #nowList {
+        min-height: 220px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        position: relative;
+      }
+      .slideshow-card {
+        width: 100%;
+        max-width: 780px;
+        background: linear-gradient(
+          180deg,
+          rgba(255, 255, 255, 0.02),
+          rgba(255, 255, 255, 0.01)
+        );
+        border-radius: 12px;
+        padding: 30px;
+        text-align: center;
+        border: 1px solid rgba(255, 255, 255, 0.03);
+        box-shadow: 0 8px 30px rgba(2, 6, 23, 0.6);
+        position: relative;
+      }
+      .slideshow-slot {
+        font-size: 20px;
+        color: var(--muted);
+        margin-bottom: 10px;
+      }
+      .slideshow-lesson {
+        font-size: 50px;
+        font-weight: 700;
+        margin: 8px 0;
+      }
+      .slideshow-class {
+        font-size: 50px;
+        font-weight: 900;
+        color: var(--accent);
+        margin: 8px 0;
+      }
+      .slideshow-teacher {
+        font-size: 24px;
+        margin-top: 10px;
+        color: var(--light);
+      }
+      .countdown {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        font-size: 50px;
+        color: var(--accent);
+        font-weight: 700;
+      }
+      .big-muted {
+        font-size: 16px;
+        color: var(--muted);
+        margin-top: 6px;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 16px;
+        line-height: 1.5;
+      }
+      th,
+      td {
+        padding: 10px;
+        border: 1px solid rgba(255, 255, 255, 0.03);
+        text-align: center;
+      }
+      th {
+        background: rgba(255, 255, 255, 0.03);
+        font-weight: 600;
+      }
+      #fullTable tbody {
+        display: block;
+        max-height: 68vh;
+        overflow-y: auto;
+      }
+      #fullTable thead,
+      #fullTable tbody tr {
+        display: table;
+        width: 100%;
+        table-layout: fixed;
+      }
+      tr.current {
+        background: linear-gradient(
+          90deg,
+          rgba(255, 204, 0, 0.12),
+          rgba(255, 204, 0, 0.06)
+        );
+      }
+      footer {
+        padding: 12px 22px;
+        color: var(--muted);
+        font-size: 13px;
+        border-top: 1px solid rgba(255, 255, 255, 0.02);
+        text-align: center;
+      }
+      .controls {
+        display: flex;
+        gap: 8px;
+        align-items: center;
+      }
+      .btn {
+        background: transparent;
+        border: 1px solid rgba(255, 255, 255, 0.05);
+        padding: 8px 10px;
+        border-radius: 8px;
+        color: var(--light);
+        cursor: pointer;
+      }
+      input[type="text"] {
+        background: transparent;
+        border: 1px solid rgba(255, 255, 255, 0.04);
+        padding: 8px;
+        border-radius: 8px;
+        color: var(--light);
+        width: 100%;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+       <img src="logo.png" alt="Logo" style="height:40px;margin-right:12px;">
+      <h1>Sinif — Real vaxt Cədvəl</h1>
+      <div style="margin-left: auto" class="controls">
+        <div class="small muted" id="clock">--:--:--</div>
+        <button class="btn" id="reloadBtn" title="Məlumatları yenilə">
+          Yenilə
+        </button>
+      </div>
+    </header>
+
+    <div class="container">
+      <div class="panel">
+        <h2>Hazırda / Sıradakı dərs</h2>
+        <div id="nowInfo" class="small muted">Yüklənir...</div>
+        <div id="nowList">
+          <div class="countdown" id="countdown"></div>
+        </div>
+
+        <h3 style="margin-top: 50px">Filterlər</h3>
+        <div class="small muted" style="margin: 8px 0">Axtar: sinif adı</div>
+        <input
+          id="search"
+          placeholder="məsələn: Preschool- Nigina"
+          type="text"
+        />
+      </div>
+
+      <div class="panel">
+        <h2>Günlük Cədvəl (hamısı)</h2>
+        <div style="overflow-y: auto; max-height: 68vh">
+          <table id="fullTable">
+            <thead>
+              <tr>
+                <th>Zaman</th>
+                <th>Tip</th>
+                <th>Sinif</th>
+                <th>Dərs</th>
+                <th>Müəllim</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      Kod: HTML + JS — <code>schedule.json</code> faylını oxuyur. Slideshow: hər
+      sinif 5s. Auto yenilənmə: 15s.
+    </footer>
+
+    <script>
+      const timeSlots = [
+        {
+          id: 1,
+          start: "08:30",
+          end: "09:10",
+          label: "1-ci dərs",
+          type: "lesson",
+        },
+        { id: 2, start: "09:10", end: "09:30", label: "Ara", type: "break" },
+        {
+          id: 3,
+          start: "09:30",
+          end: "10:10",
+          label: "2-ci dərs",
+          type: "lesson",
+        },
+        { id: 4, start: "10:10", end: "10:30", label: "Ara", type: "break" },
+        {
+          id: 5,
+          start: "10:30",
+          end: "11:35",
+          label: "3+4 dərs",
+          type: "lesson",
+        },
+        { id: 6, start: "11:35", end: "11:50", label: "Ara", type: "break" },
+        {
+          id: 7,
+          start: "11:50",
+          end: "12:30",
+          label: "5-ci dərs",
+          type: "lesson",
+        },
+        {
+          id: 8,
+          start: "12:30",
+          end: "13:30",
+          label: "Öğle arası",
+          type: "break",
+        },
+        {
+          id: 9,
+          start: "13:30",
+          end: "14:35",
+          label: "6+7 dərs",
+          type: "lesson",
+        },
+        { id: 10, start: "14:35", end: "14:55", label: "Ara", type: "break" },
+        {
+          id: 11,
+          start: "14:55",
+          end: "16:02",
+          label: "8-ci dərs",
+          type: "lesson",
+        },
+      ];
+
+      let scheduleData = { classes: {} };
+      let slideTimer = null,
+        currentSlideIndex = 0,
+        slideRows = [];
+
+      function hhmmToMinutes(s) {
+        const [hh, mm] = s.split(":").map(Number);
+        return hh * 60 + mm;
+      }
+      function nowMinutes() {
+        const d = new Date();
+        return d.getHours() * 60 + d.getMinutes();
+      }
+      function findCurrentSlotIndex() {
+        const nowM = nowMinutes();
+        for (let i = 0; i < timeSlots.length; i++) {
+          const s = hhmmToMinutes(timeSlots[i].start);
+          const e = hhmmToMinutes(timeSlots[i].end);
+          if (nowM >= s && nowM < e) return i;
+        }
+        return -1;
+      }
+      function escapeHtml(s) {
+        return (s || "")
+          .replaceAll("&", "&amp;")
+          .replaceAll("<", "&lt;")
+          .replaceAll(">", "&gt;");
+      }
+
+      async function loadSchedule() {
+        try {
+          const resp = await fetch("schedule.json", { cache: "no-store" });
+          if (resp.ok) scheduleData = await resp.json();
+        } catch (e) {
+          console.error(e);
+        }
+      }
+
+      function startSlideShow() {
+        if (slideTimer) return; // bir dəfə başlat
+        currentSlideIndex = 0;
+        function render() {
+          const nowContainer = document.getElementById("nowList");
+          nowContainer.innerHTML = "";
+          if (slideRows.length === 0) {
+            nowContainer.innerHTML = `<div class="slideshow-card"><div class="slideshow-slot">Məlumat yoxdur</div></div>`;
+            return;
+          }
+          const r = slideRows[currentSlideIndex];
+          const card = document.createElement("div");
+          card.className = "slideshow-card";
+          card.innerHTML = `<div class="slideshow-slot">${r.title} — ${
+            r.slot.label
+          } (${r.slot.start}-${r.slot.end})</div>
+    <div class="slideshow-class">Sinif: ${escapeHtml(r.class)}</div>
+    <div class="slideshow-lesson">Dərs: ${escapeHtml(r.lesson)}</div>
+    <div class="slideshow-teacher">Müəllim: ${escapeHtml(r.teacher)}</div>`;
+          nowContainer.appendChild(card);
+          currentSlideIndex = (currentSlideIndex + 1) % slideRows.length;
+        }
+        render();
+        slideTimer = setInterval(render, 5000);
+      }
+
+      function buildNowList() {
+        const idx = findCurrentSlotIndex();
+        const slot = timeSlots[idx] || {
+          label: "--",
+          start: "--",
+          end: "--",
+          type: "lesson",
+        };
+
+        const turkishToEnglishDays = {
+          Pazartesi: "Monday",
+          Salı: "Tuesday",
+          Çarşamba: "Wednesday",
+          Perşembe: "Thursday",
+          Cuma: "Friday",
+          Cumartesi: "Saturday",
+          Pazar: "Sunday",
+        };
+        const todayTurkish = new Date().toLocaleDateString("tr-TR", {
+          weekday: "long",
+        });
+        const todayKey = turkishToEnglishDays[todayTurkish] || "Monday";
+
+        let rows = [];
+        for (const className of Object.keys(scheduleData.classes || {})) {
+          const classScheduleForToday =
+            scheduleData.classes[className][todayKey];
+          if (!classScheduleForToday) continue;
+          let nextSlot = null;
+          if (slot.type === "lesson") nextSlot = slot;
+          else
+            nextSlot =
+              timeSlots.slice(idx + 1).find((s) => s.type === "lesson") || null;
+
+          if (nextSlot) {
+            const entry = classScheduleForToday[String(nextSlot.id)];
+            if (entry)
+              rows.push({
+                class: className,
+                lesson: entry.lesson,
+                teacher: entry.teacher,
+                slot: nextSlot,
+                title:
+                  slot.type === "lesson" ? "Hazırda dərs" : "Sıradakı dərs",
+              });
+          }
+        }
+
+        slideRows = rows;
+        document.getElementById("nowInfo").textContent =
+          slot.label + ` (${slot.start}-${slot.end})`;
+        startSlideShow();
+        updateCountdown(slot);
+      }
+
+      function updateCountdown(slot) {
+        const countdownEl = document.getElementById("countdown");
+        function tick() {
+          const now = new Date();
+          const [sh, sm] = slot.end.split(":").map(Number);
+          const endDate = new Date();
+          endDate.setHours(sh);
+          endDate.setMinutes(sm);
+          endDate.setSeconds(0);
+          let diff = Math.max(0, endDate - now);
+          let minutes = Math.floor(diff / 60000);
+          countdownEl.textContent =
+            slot.type === "break" ? `${minutes}:00` : "";
+        }
+        tick();
+        setInterval(tick, 1000);
+      }
+
+      function buildFullTable() {
+        const tbody = document.querySelector("#fullTable tbody");
+        tbody.innerHTML = "";
+        const currentIdx = findCurrentSlotIndex();
+        const turkishToEnglishDays = {
+          Pazartesi: "Monday",
+          Salı: "Tuesday",
+          Çarşamba: "Wednesday",
+          Perşembe: "Thursday",
+          Cuma: "Friday",
+          Cumartesi: "Saturday",
+          Pazar: "Sunday",
+        };
+        const todayTurkish = new Date().toLocaleDateString("tr-TR", {
+          weekday: "long",
+        });
+        const todayKey = turkishToEnglishDays[todayTurkish] || "Monday";
+        const filterValue = document
+          .getElementById("search")
+          .value.toLowerCase();
+
+        for (const slot of timeSlots) {
+          let rows = [];
+          for (const className of Object.keys(scheduleData.classes || {})) {
+            if (filterValue && !className.toLowerCase().includes(filterValue))
+              continue;
+            const classScheduleForToday =
+              scheduleData.classes[className][todayKey];
+            if (!classScheduleForToday) continue;
+            const entry = classScheduleForToday[String(slot.id)];
+            if (entry) rows.push({ class: className, ...entry });
+          }
+          if (!rows.length) {
+            const tr = document.createElement("tr");
+            if (timeSlots.indexOf(slot) === currentIdx)
+              tr.classList.add("current");
+            tr.innerHTML = `<td>${slot.start}-${slot.end}</td><td>${slot.label}</td><td colspan="3">—</td>`;
+            tbody.appendChild(tr);
+          } else {
+            rows.forEach((r, j) => {
+              const tr = document.createElement("tr");
+              if (timeSlots.indexOf(slot) === currentIdx)
+                tr.classList.add("current");
+              if (j === 0)
+                tr.innerHTML = `<td rowspan="${rows.length}">${slot.start}-${
+                  slot.end
+                }</td><td rowspan="${rows.length}">${
+                  slot.label
+                }</td><td>${escapeHtml(r.class)}</td><td>${escapeHtml(
+                  r.lesson
+                )}</td><td>${escapeHtml(r.teacher)}</td>`;
+              else
+                tr.innerHTML = `<td>${escapeHtml(r.class)}</td><td>${escapeHtml(
+                  r.lesson
+                )}</td><td>${escapeHtml(r.teacher)}</td>`;
+              tbody.appendChild(tr);
+            });
+          }
+        }
+        const currentRow = tbody.querySelector("tr.current");
+        if (currentRow)
+          tbody.scrollTop = currentRow.offsetTop - tbody.offsetTop - 20;
+      }
+
+      function updateClock() {
+        document.getElementById("clock").textContent =
+          new Date().toLocaleTimeString();
+      }
+
+      async function refreshDataOnly() {
+        await loadSchedule();
+        buildFullTable();
+        buildNowList();
+      }
+
+      document.getElementById("reloadBtn").onclick = refreshDataOnly;
+      document.getElementById("search").addEventListener("input", () => {
+        buildFullTable();
+      });
+      setInterval(updateClock, 1000);
+      (async () => {
+        await refreshDataOnly();
+        setInterval(refreshDataOnly, 15000);
+      })();
+    </script>
+  </body>
+</html>
